@@ -1,0 +1,27 @@
+Ecconomy In-Game
+
+Canon (now): see canon_economy_now.txt. Mobile uses Eve-like in-ledger ownership. No cash-for-currency. Off-client P2E is not the present plan.
+
+
+OVERVIEW
+Things you find in-game can be turned into an NFT that can be used to trade and 
+sell with other players. These items can be quite extensive, and provide players
+a way to barter like in a real survival situation. Depending on the item, the value
+can be greater or less. It all depends on availability of said item. Some items are 
+craftable only, meaning you can't find it normally. This provides the game with a 
+unique mechanic that based off of experience and discoveries, a player can build
+unique blueprints, recipees, and or chemical compounds that can increase survivalability
+in-game. 
+
+
+What can you turn into an NFT?
+ Clothing
+ Gear
+ Weapons
+ Tools
+ Vehicles
+ Gadgets
+ Controlers (Automation)
+ Seeds
+ Medicine
+ Augments

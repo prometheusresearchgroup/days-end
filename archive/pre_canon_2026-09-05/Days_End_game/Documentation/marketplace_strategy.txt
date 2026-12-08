@@ -1,0 +1,83 @@
+Days End Marketplace: Instructions, Deployment, and Strategy Guide
+
+STATUS 2026-08-23: Later / external draft — not the mobile v1 plan.
+Live lock: Notes_overview/canon_economy_now.txt (Eve-like in-ledger ownership, no PLEX analogue, no P2W).
+This file remains the off-client ownership / cash-out sketch if a Steam or external layer is opened later.
+
+This document provides a comprehensive overview of the Days End marketplace system, including its features, technical deployment strategy, and overarching business/gameplay strategy. It is designed as a reference for development, legal compliance, and operations teams. The marketplace is a key component of the player-driven economy, enabling real ownership, cross-border commerce, and alliance incentives while minimizing fees and regulatory risks.
+1. Marketplace Description
+The marketplace is a separate web-based platform (marketplace.daysend.com or a PWA/standalone app) that facilitates player-to-player and alliance trading of in-game items, tech, and resources. It is not embedded in the mobile game app to avoid app store fees on crypto transactions and ensure compliance. The game app acts as an “interface” to hand off players to the marketplace via secure tokens.
+Key Features
+	•	Item/Tech Trading: Players list/sell crafted items (e.g., pemmican, weapons) or tech blueprints (e.g., UV trap recipes). Formats: Auctions, fixed price, buy-it-now. Escrow holds items until payment confirms.
+	•	Alliance Sales & Distributions:
+	◦	Alliances list shared items (e.g., excess jerky from group foraging).
+	◦	Proceeds auto-distributed to active members (equal share or weighted by contribution score). Freeloaders get 0%.
+	◦	Code example (Python stub for backend): def distribute_proceeds(alliance, proceeds: float):
+	◦	    active_members = [m for m in alliance.members if not m.is_freeloader]
+	◦	    share = proceeds / len(active_members) if active_members else 0
+	◦	    for member in active_members:
+	◦	        member.wallet_balance += share
+	◦	    return {"distributed_to": len(active_members), "share_per_member": share}
+	◦	
+	•	Tech Sharing: Alliances inherit member’s tech (added to shared inventory). Instant revocation if member becomes freeloader (remove access via DB flag).
+	◦	Code example: def update_tech_access(alliance, member, is_freeloader: bool):
+	◦	    if is_freeloader:
+	◦	        for tech in member.tech:
+	◦	            if tech in alliance.shared_tech:
+	◦	                alliance.shared_tech.remove(tech)
+	◦	        return "Tech access revoked instantly"
+	◦	    else:
+	◦	        alliance.shared_tech.extend(member.tech)
+	◦	        return "Tech shared with alliance"
+	◦	
+	•	Payments & Currency (“Mad Money”):
+	◦	Mad Money: Stable in-game token pegged 1:1 to USDC (USD stablecoin on Solana).
+	◦	Dual ramps:
+	▪	Fiat (all countries): Buy mad money in-app via Apple/Google (15–30% fee absorbed into exchange rate).
+	▪	Crypto (eligible countries only): Buy mad money on external marketplace with USDC via Phantom Wallet (low Solana fees ~$0.00025/tx).
+	◦	Cash-out: External only; mad money → USDC minus 5% game fee (to wallet). Ineligible: Fiat-only via bank (higher fees).
+	•	Safe Zone Integration: Accessible from neutral zone (global hub); handoff for trading.
+	•	Other: Search/filter by rarity, anti-scam reports, 1–5% game fee on trades (covers ops), KYC for cash-outs >$600.
+2. Deployment Strategy
+The marketplace is deployed as a separate service from the game app and node servers to isolate crypto risks and optimize load. Use cloud infrastructure for scalability.
+Tech Stack
+	•	Backend: Python FastAPI (API), Solana SDK for crypto (e.g., solana-py for wallet interactions).
+	•	Frontend: React.js/Vue.js for web/PWA (mobile-friendly; Phantom Wallet connect).
+	•	Database: PostgreSQL for listings/escrow; Redis for caching/queues (auctions, real-time bids).
+	•	Crypto Integration: Solana (mainnet/testnet for dev), Phantom Wallet API for connect, USDC SPL token for peg.
+	•	Security: JWT for auth/handoffs, HTTPS/TLS, rate limiting (FastAPI middleware), Cloudflare WAF for DDoS.
+	•	Payments: Stripe for fiat ramps (cross-border), Circle for USDC mint/burn (regulated).
+Deployment Steps
+	1	Setup Infrastructure (AWS recommended for global reach; alternatives: Vercel for frontend, Heroku for backend):
+	◦	Domain: marketplace.daysend.com
+	◦	Hosting: Frontend on Vercel/Netlify (CDN), backend on AWS EC2/ECS (auto-scale).
+	◦	DB: AWS RDS Postgres + Redis Elasticache.
+	2	Crypto Setup:
+	◦	Create mad money SPL token on Solana (use spl-token CLI; peg to USDC via reserves).
+	◦	Deploy smart contract for mint/burn (Anchor Rust with authority checks).
+	◦	Wallet connect: Use @solana/web3.js for frontend integration.
+	3	CI/CD: GitHub Actions for builds/tests/deploy.
+	4	Geo-Restrictions: Cloudflare GeoIP to show/hide crypto features (e.g., wallet button) based on eligible countries.
+	5	Monitoring: Prometheus/Grafana for load; Sentry for errors; Chainalysis for crypto AML monitoring.
+	6	Launch: Beta with eligible countries; full rollout after audits (2–3 firms: Certik/Slowmist ~$10–50K).
+Load & Scaling
+	•	Estimated traffic: 10–20% of DAU (42K–84K max) → 4K–16K concurrent.
+	•	Scale: Auto-scaling groups (AWS); serverless for auctions (Lambda).
+	•	Cost: ~$200–1K/mo at max (EC2 + RDS).
+3. Strategy Behind It
+The marketplace is designed to create a vibrant, player-owned economy while driving engagement and revenue.
+	•	Business Strategy:
+	◦	Monetization: 5% fee on crypto trades (low to encourage volume); fiat IAP for credits (covers app store cut). Projected revenue: 5% of $1–5M annual trade volume = $50K–250K.
+	◦	Player Retention: Ownership (NFT items) + income potential incentivizes daily play (missions for loot to sell). Alliances amplify this (shared sales/distributions).
+	◦	Market Capture: Focus on P2E hotspots (Philippines, Vietnam, Nigeria) with crypto ramps to boost 3–5% capture. Fiat for broad access.
+	◦	Risk Mitigation: Separate marketplace isolates crypto regs; compliant fiat ensures app store presence (90%+ user acquisition).
+	•	Gameplay Strategy:
+	◦	Player-Driven Economy: All items from crafting/loot — no paywalls. Mad money enables true P2E (earn from sales).
+	◦	Alliance Incentives: Distributions exclude freeloaders; tech sharing revoked instantly — enforces contribution.
+	◦	Crypto Advantages: Low-fee USDC payouts in eligible countries make it appealing for real income generation without 30% cut.
+	◦	Growth Loop: Marketplace + safe zone fosters community (trades, chats), boosting retention 20–30% (per P2E benchmarks).
+Challenges & Mitigations
+	•	Regulatory: Crypto bans — geo-restrict; app rejection — no in-app links.
+	•	Security: Hacks — audits, multisig mints; inflation — collateralized minting.
+	•	User Experience: Handoff seamless via JWT; tutorials for wallet setup (external site).
+This is the blueprint — ready for development. If you’d like code for the marketplace backend or Solana contract, let me know!

@@ -1,0 +1,38 @@
+DAYS END — WORKING CANON / ARCHIVE LOCK
+Locked 2026-09-05. Packet 20260905-01 authorized 2026-09-05 (Phase 1 loop only). Does not add systems.
+
+WORKING CANON
+The session locks in Notes_overview/canon_*.txt are the live layout.
+Read order: canon_economy_now, canon_hub, canon_time_meters, canon_hosts,
+canon_city_map, canon_skills, canon_items, canon_teaching, this file.
+Overview.txt is identity/lore origin. Stats.txt is a list, not systems.
+Four surfaces (canon_hub / canon_city_map) are the layout. Not a walk.
+Not Days_End_Layout.py.
+
+EXAMPLE THAT SUPERSEDED THE OLD FRAMEWORK
+Sky / world day is 1 real day = 1 world day (canon_time_meters.txt).
+REAL_TO_INGAME_DAY_RATIO = 25 is creep / lore age only.
+It does not drive the sky. It does not drive the larder.
+Any server file that uses 25 as the day is the old framework.
+
+ARCHIVED (do not resume as the engine)
+Moved 2026-09-05 to:
+  archive/pre_canon_2026-09-05/Days_End_game/
+  archive/pre_canon_2026-09-05/Coding_Parameters_logic_initial_overview/
+Those trees were written for a less refined game (25:1 world clock,
+reset_on_death, catalog dump, alliance in v1, walkable layout, HAS/stun).
+Keep for history. Do not copy forward. Do not expand.
+
+NOT LIVE
+game_pyrymid.txt — superseded view spec.
+marketplace_strategy.txt — later, non-mobile (now inside the archive).
+starting_zones.txt — menu, not a ship list (canon_city_map.txt).
+
+AUTHORIZED PACKET (20260905-01)
+Hideout tick + forage tree + one death (same bunker, carried lootable, stored kept)
++ one Gen 1 host. Mobile: JSON command/state only — no graphic toolkit in the engine.
+Catalogs closed. No 25:1 day. No alliance. No meter merge. Do not resume archive.
+
+UNTOUCHED
+NFT burn as written. No P2W. One bunker, no alts. Alliances Phase 2.
+Body meters vs bunker meters still paused (two layers, not a merge).

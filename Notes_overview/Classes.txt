@@ -1,0 +1,24 @@
+Classes and Skillsets
+
+Canon: see canon_skills.txt. Phase 1 start leans are Survivalist, Mechanic, Tinkerer only.
+A lean is unique verbs + better odds, not a lockout. No curses. Later lines are story/phase gated. Phase 2 opens a set; the list is still incomplete.
+
+Skillsets:
+ 
+ Survivalist --> Hunting --> Foraging --> Orientation --> Baisc Tool Construction --> Shelter Building
+ Mechanic --> Vehicle Maintance --> Generators and Pumps --> Electronics --> Electrician --> Repairing Machines
+ Tactician --> Combat Bonus --> Points of Entry --> Tactical Advantage --> Formations --> Tools for the Job
+ Medical --> Surgery --> Beyond First Aid --> Pharmacist --> Resucitation and Rescue --> virology
+ Computer --> Hacking --> Communications --> Blueprints --> Automated Systems --> Programming
+ Botanist --> Seeds --> Plant Cycles --> Ecco-System Symetry --> Plant Nutrition --> Plant Identification
+ Weapons Master --> Hand Guns --> Melee Weapons --> Rifles --> Sniper Rifles --> Explosives
+ Martial Arts --> Hand to Hand --> Meditation --> Metabolic Balance --> Melee Weapons --> Monk
+ Chemist --> Explosives --> Bio-Chemist --> Batteries --> Drugs/Poisons --> Metalurgy
+ Engineer --> Civil Engineering --> Robotics --> Fortification --> Weapon Development --> Advanced Tool Making 
+ Tinkerer --> Lock picking -->safe cracking --> hotwire --> MacGyver --> Traps
+ 
+ Uncovered classes (uncovered through game progression)
+ Physicist --> Theoretical Physicist --> Applied Physicist --> Experimental Physicist 
+ AI Specialist --> AI framework --> AI architect --> AI modeling
+ Genetesist --> epigenetics --> genetic breakdown --> vectors and genetic implanting
+ Bio-Engineer --> prosthetics --> alien fungai --> artificial life

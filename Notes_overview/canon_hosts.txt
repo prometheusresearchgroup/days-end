@@ -1,0 +1,35 @@
+DAYS END — HOSTS / PHASE 1 COMBAT LOCK
+Locked 2026-08-23 after challenge 3. Does not authorize code. Does not add later-gen bodies.
+
+PHASE 1 IS THE GAME
+Phases stay locked until the server has progressed enough to unlock the next story/evolution.
+Gen 2+ (rebirth, chameleon, hives, spitters) do not appear until that unlock.
+Slow-roll: fighting mechanics escalate inside Phase 1. They do not dump the catalog on day one.
+
+THE GEN 1 BODY (overview)
+Nematode host. Translucent. Human-strong, human-fast in the dark.
+Feed on starch/sugar.
+Kill: sever or CRUSH the head. A club / blunt object is enough if they do not surround you.
+Ranged is not a Phase 1 requirement. Guns may exist as finds; they are not the teaching weapon.
+
+OBSERVE, DO NOT INSTRUCT
+There is no tutorial, tooltip, or quest that says “use light.”
+Boot tutorial (controls / nav / you will die / you are alone) is canon_teaching.txt only.
+The player must notice: lethargy in day, glow after being lit, head-kill, bait-smell, clicks.
+If the board hides the tell, observation is impossible. Feedback is honest. Instruction is not.
+
+LIGHT IS NOT ONE CANNED BUTTON
+Do not pigeonhole light into a single generic stun.
+Written options already on disk (discoveries): day lethargy, post-light glow (minutes), burst can blind, UV later, IR is how they see.
+Variety is allowed. Randomness is not. Same light, same time, same result — or the player cannot learn.
+Harmonics / UV kits stay discovery, not day-one loadout.
+
+TREE VS BOARD
+Tree (forage/travel): read day/night, glow, smell of starch, numbers. No fight resolution.
+Contact (seen/grabbed/too many) → tactical instance.
+Board (Phase 1): stealth. Sneak, strike from behind, crush/sever the head. Body hits do not equal dead.
+Surround is how Gen 1 beats a lone club. A gun may exist as a find; firing is noise and can swarm the block (canon_items.txt).
+No stealth tutorial. Swarm and death teach.
+
+UNTOUCHED
+Sky 1:1 (canon_time_meters). Tactical camera, not 3rd-person walk (canon_hub). Lore 99/2/1 and “why immune” stay narrative, not a stat.

@@ -1,0 +1,127 @@
+Starting Points
+
+Canon: see canon_city_map.txt. This list is the start-location menu. Phase 1 does not promise every city on day one. Player picks a location; bunker sits near that shared city; they open on a tiny outer-perimeter slice.
+
+Countries:
+
+USA
+China
+Russia
+Brazil
+Iran
+Israel
+Nigeria
+Japan
+Thailand
+Greece
+Italy
+France
+Spain
+England
+Argentina
+Vietnam
+Philipines
+Mexico
+
+
+Cities: 
+
+USA	
+		New York
+		Chicago
+		Las Angeles
+		Dallas
+
+China
+		Bejing 
+		Guangzhou
+		Chongping
+		Shanghai
+
+Russia
+		Moscow
+		Saint Petersburg
+		Chelyabinsk
+		Kazan
+
+Brazil
+		Porto Alegre
+		Brasilia
+		Sao Paulo
+		Belo Horizonte
+		
+Iran
+		Tehran
+		Yazd
+		Mashhad
+		Isfahan
+		
+Israel
+		Haifa
+		Jerusalem
+		Ashdod
+		Beersheba
+		
+Nigeria
+		Ibadan
+		Benin City
+		Lagos
+		Port Harcourt
+		
+Japan
+		Sapporo
+		Osaka
+		Kyoto
+		Kobe
+
+Thailand
+		Bangkok
+		CHiang Mai
+		Pattaya
+		Ayutthaya
+
+Greece
+		Athens
+		Thessaloniki
+		
+Italy
+		Rome
+		Milan
+		Napales
+
+France	
+		Paris
+		Bordeaux
+		Lyon
+
+Spain
+		Barcelona
+		Madrid
+
+England
+		London
+		Manchester
+
+Argentina
+		Cordoba
+		Rosario
+
+
+Vietnam
+		Hanoi
+		Ho Chi Minh City
+		Da Nang
+
+Philipines
+		Quezon City
+		Manila
+		Davao City
+		
+Mexico
+		Guadalajara
+		Mexico City
+		Puebla
+		Monterrey
+
+
+

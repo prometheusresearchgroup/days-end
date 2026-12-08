@@ -1,0 +1,57 @@
+ALLIANCES
+
+Alliances are a core of the game. It is important to develop your own research and development,
+but in order to truly grwo within the game and take part in the larger aspect of it, you need
+more people. Alliances have always assited players in accomplishing these tasks, and our game
+is no different. We will, however, be approaching alliances in some novel ways. 
+
+First lets examine some of the difficulties with alliances in other games:
+
+	1. One player is controler of the alliance, which means anyone can just go out and create an alliance.
+	This leads to oversaturation of alliances, and severly limits gameplay.
+	2. With having only one leader, alliances die frequently, or there is an over abundance of "farmers"
+	and activity is severly limited.
+	3. With power congregating to the top three alliances, any new alliances that are created don't stand 
+	much of a chance to compete. This also leaves many players disenfranchised. 
+	4. As alliances grow bigger, they start running into a revolving door with people bouncing from one 
+	alliance to the other, looking for a place to fit. 
+	5. Alliances struggle with member activity, and the incentives to participate or even track participation
+	are really low. 
+	6. One alliance to rule them all. Most games take a king approach to the game, where one alliance gets
+	most. This again leads to poor retention rates and poor activity, furthering the disenfranchisement of
+	players. 
+	
+	Summary: Too many alliances, too easy to create, low activity rates, winner takes most, player disenfranchisement,
+	low participation rates, communication and participation suffers, many players miss out on the alliance aspects 
+	of the game.
+	
+How to more effectively approach the Alliance System
+
+	1. Alliances cannot be created by a single player alone
+	2. Alliance creation requires 2-3 players who become the "founders."
+	3. Founders do not control anything within the alliance except, agreeing on new applying applicants
+	4. The alliance is a community model, which varies greatly from the centralized role in current models
+	5. There is no heiarchy. This eliminates a "leadership" team that is controling all of the direction of the alliance.
+	6. The alliance self checks, meaning, if players don not participate in the good of the alliance, they get labeled aspect
+	"freeloaders." If they get labeled as such, they lose access to research sharing, resource sharing, and ability to participate
+	in alliance events.
+	7. Players, based off of their current strengths will have alliance specific activities that they can participate in. These
+	activites increase your "Alliance Value Score." The higher the score, the more sharing and resrouces you can share in within the 
+	alliance.
+	8. The initial founders will also be able to vote on whether to kick out the "freedloaders" at any time. 
+	9. Alliances are all closed alliances. This means there is no auto join feature. When players apply to an alliance, the founding
+	members see what is called the "social score" of the player. This shows a few metrics like: in-game activity, frequency of login, 
+	current class, latest in-game development. With this application in hand, alliances can chose whether or not to let a player in.
+	10. Negative consequences of "freedloaders." Freedloaders can ultimately start creating a loss amongst the other players in the 
+	alliance of research, development, manufacturing, and food production. It becomes in the interest of the alliance to kick freedloaders.
+	11. Research sync is a feature that encourages alliance participation. It takes a month of consistent engagement to sync research and 
+	manufacturing levels with the rest of the group. As you increase your alliance value, that sync will happen even quicker. Additionally,
+	resources that are provided for the alliance also become available to players with higher alliance value scores. This rewards the 
+	player for being active in numerous ways. NPC's will treat you differently based off of your alliance value score, providing additional
+	favors and access. 
+	12. Founders can also be replaced if they become inactive for too long. A group cannot efficiently function without each memebr playing
+	their part.
+	13. Alliances are also limited in size by their resources and production capacities. This also puts a physical restraint on the size an
+	alliance can grow. Ideal alliance sizes are anywhere from 5-15 members. This encourages a smaller group approach, and avoids the winner 
+	take all that currently happens in alliance models. An alliance isn't about size and "power" rating, its about engagement and activity. 
+	The more active cells, the more individual players feel part of a community, and that their contributions really do matter.

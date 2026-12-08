@@ -1,0 +1,24 @@
+DAYS END — ITEMS / TECH / PHASE 1 STEALTH LOCK
+Locked 2026-08-23 after path 5 (items). Does not authorize code.
+
+PROGRESSION
+Items and tech follow the same gate as skills. Phase 1 is gaining bearings after collapse. The binder (robots, controllers, propulsion, alien fungus kits, invented weapons, full gun tables) stays closed until story/phase opens it.
+
+PHASE 1 PSYCHOLOGY
+World order is gone. Instinct is every person for themselves. There are so few humans that the usual apocalypse-betrayal density does not apply. Survival first. Phase 1 contact is rare by map design (canon_city_map.txt), not because PvP is switched off.
+
+PHASE 1 SHELF
+Live: simple tools, crude/blunt melee (can break), clothing/gear, regional forage plants, bunker water/calories/wood, stored books as knowledge (not a shop SKU).
+Rare finds: handguns / rifles may exist. They are not the teaching weapon.
+Not Phase 1 systems: explosives-as-kit, robots, controllers, propulsion, computers-as-automation, alien fungus exploitation.
+
+STEALTH IS THE PHASE 1 FIGHT
+Stay hidden. Instances are sneak → attack from behind → crush/sever the head (canon_hosts.txt).
+Noise (a shot, a careless tree, a loud approach) does not “fail a stealth check” in a tutorial. It **calls more hosts**. Swarm is the teacher.
+A gun is a loud tool. You can fire it. You have told the block where you are.
+
+TEAM SIZE
+Phase 1: few NPCs, few players. Tactical play is a tiny roster (often one body, sometimes two). Surround is how they beat a lone club. You do not have an XCOM squad. Specialization via NPCs is real but **thin**.
+
+UNTOUCHED
+Leans: canon_skills.txt. Hosts/observe: canon_hosts.txt. Economy: Eve-like in-ledger; no P2W.

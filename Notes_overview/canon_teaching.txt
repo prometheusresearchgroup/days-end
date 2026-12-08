@@ -1,0 +1,20 @@
+DAYS END — TEACHING / TUTORIAL LOCK
+Locked 2026-08-23. Does not authorize code. Does not write lore.
+
+LORE
+Full lore can be written later. It is not a requirement to design the Phase 1 loop or the engine.
+
+HOW THE GAME TEACHES
+Experience. No wisened wizard, companion guide, or quest-giver who explains systems.
+Light, head-kill, noise/swarm, starch, night — the player notices or pays (canon_hosts.txt, canon_items.txt).
+
+BOOT TUTORIAL (allowed)
+One grounding pass only:
+- controls and navigation of the four surfaces (bunker schematic, city board, tree, tactical board)
+- the situation in brief (collapse; you have a hole)
+- the contract: you will likely die; you will have to figure it out; you are on your own
+
+After that, the tutorial lets go. It does not teach stealth, light, or the catalog.
+
+DEATH IS THE LESSON
+A new face, same bunker, same scores (canon_hub.txt). The boot tutorial may say that once. It does not hold your hand through the second death.

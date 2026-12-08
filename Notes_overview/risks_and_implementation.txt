@@ -1,0 +1,13 @@
+RISKS and IMPLEMENTATION
+
+Things to be aware of:
+
+code miners that can find the easter eggs implemented in the game
+
+how to incorporate ai into the code so that things can happen organically
+and not be contrived through code and ineffecient systems. 
+
+Being able to provide the ai with specific game parameters to make decisions
+on when to launch specific events. 
+
+ 

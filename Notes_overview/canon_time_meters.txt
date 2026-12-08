@@ -1,0 +1,34 @@
+DAYS END — TIME / METERS LOCK
+Locked 2026-08-23 after challenge 2. Does not authorize code. Does not add meters.
+
+LAYERS (already agreed)
+Bunker (always): water, calories, wood, sanitation/hygiene. At home, the bunker is the only stomach.
+Loadout (hatch open only): fatigue, hunger, hydration, sleep debt. Paid down at home from the pile + berth.
+Character stats (Strength, Endurance, Metabolism, Sleep Dependence, Muscle tone, Dexterity, Reflexes, Memory Recall) are rate/option modifiers, not extra bars.
+Kill-list entries are not systems until a verb exists.
+
+THREE CLOCKS — DO NOT SHARE ONE RATIO
+1. World / sky (always on, human-scale)
+   Readable day/night. Default: 1 real day = 1 world day.
+   Hosts sluggish in light. A deploy that crosses a server night costs sleep.
+2. Bunker larder (real time)
+   Casual (1–3 logins/week) is not punished if the hole was left provisioned.
+   ~Week 1 offline, provisioned: almost flat.
+   ~14 days: compounding (spoil, hygiene, NPC pressure).
+   ~30 days: ruin if they left it thin. Fat larder + small crew lasts longer than many mouths + empty tank.
+3. Session cost (online)
+   Time compresses for RESOLVED WORK only (a tree spends an afternoon; an instance spends a night).
+   Idle schematic / menu time does not vacuum the pantry.
+   Play is expensive. Presence is not.
+
+CREEP / LORE AGE
+REAL_TO_INGAME_DAY_RATIO = 25 stays on generational/lore compression only.
+It does not drive the sky. It does not drive the larder.
+
+NEGLECT VS ABANDON
+Month-scale neglect ruins the hole and KEEPS the name/scores. You return to a wreck.
+Abandon (canon_hub.txt) is the only chosen reputation wipe / start-from-scratch.
+AFK is not a laundry.
+
+UNTOUCHED
+One bunker, no alts. NFT burn as written. Economy: canon_economy_now.txt. Hub: canon_hub.txt.

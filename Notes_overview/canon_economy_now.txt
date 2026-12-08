@@ -1,0 +1,19 @@
+DAYS END — ECONOMY LOCK (NOW)
+Locked 2026-08-23. Does not add systems. Does not change NFT burn/loot.
+
+PRESSING
+This is not the live build priority. It exists so later packets do not ship the wrong market.
+
+NOW (MOBILE)
+Ownership is Eve-like and in-ledger: the server is the book. You hold items, you trade them, you lose what you carry, the hideout keeps what you stored. No wallet. No chain. No cash-out pipe. No buying the market currency with real money (no PLEX analogue).
+
+If you want to buy from other players, contribution to the game is required by design. That gate uses what is already written (trust / contribution / alliance value) — not a purchased token.
+
+NOT NOW
+True off-client ownership and P2E cash-out (marketplace_strategy.txt: Mad Money, USDC, Phantom) stay a later, non-mobile option. Steam/external is the realistic home if that layer returns.
+
+NEVER
+Pay-to-win. Real money may not buy hideout power, combat power, research sync, cell standing, or a stack of market currency.
+
+UNTOUCHED
+Overview death rule: carried NFT burns; lootable copy remains. Stays as written until a human-approved packet. Dormant until an owned-object layer exists.

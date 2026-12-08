@@ -1,0 +1,89 @@
+ITEMS LIST
+
+Canon: see canon_items.txt. Phase 1 shelf is tools, blunt, kit, forage plants, larder, books-as-knowledge. Guns are rare loud finds, not the lesson. Later categories stay in the binder until story/phase opens them.
+
+CATEGORY:
+
+ tools
+ weapons
+ books
+ plants
+ fungus
+ computers
+ robots
+ tactical
+ agriculture
+ mechanical
+ electrical
+ energy
+ medical
+ chemical
+ medicinal
+ poison/toxin
+ drugs
+ informatics
+ trash
+ metals
+ controlers
+ propulsion
+ fuel
+ transportation
+ Clothing
+ Gear
+ 
+ 
+ Explanation:
+ 
+ Tools - tools can be used to interact in the world, making jobs easier just like in 
+ real life. There are plenty of things that cannot be accomplished without an appropriate
+ tool. Some tools will require a fuel source or electricity to opporate. Others are
+ classified as simple tools, like hammers, axes, hoes, shovels, etc. Simple tools don'
+ require a fuel source, but they will fatigue the individual using them. Tools can be 
+ crafted as well as found throughout the world. They are abundant, but may require fighting
+ aliens to retrieve. Specialized tools can only be found in specific locations and require
+ a specific expertise in order to use. 
+ 
+ Weapons - There are several classifications of weapons. Melee weapons are the most simple
+ of the weapons available, and can be crafted out of almost anything. The poorer the choice
+ of material, the more likely the weapon will break under stress of use. Anyone can use and 
+ craft melee weapons. Some classes will give additional bonuses to use with melee weapons.
+ Another class of weapons are projectile weapons. Projectile weapons can include hand guns,
+ rifles, shotguns, crossbows, and compound bows. Some classes will have a bonus using these 
+ weapons, which includes things life fast reload, bolt recovery, and higher accuracy. There 
+ is an explosive class of weapons that can breach walls, doors, mass kill, among other things. 
+ Just like with the other weapon types, some classes can gain specific bonuses with these weapons.
+ Lastly, there are specialized weapons that can be invented based off of the world progression.
+ 
+ Books - Books are an important source of knowledge and can assist in building proficiency within
+ various classes. Additionally, there may be various tips and guides that can further research or
+ understanding within a specific field. In order to effectively research and invent, there needs
+ to be a basis of understanding. Books help to provide that. They are not sellable, and they are 
+ not convertable into an NFT. However, they can be safely stored in your bunker for use by your 
+ crew, and even alliance. 
+ 
+ Plants - Plants are abundant and regional. Within each starting zone, there will be useful indigenous
+ plants that can be used for various purposes, including eating, medicinal, poisonous, pharmaseutical,
+ stimulant, and can even be used to craft drugs. Additionally, seeds can often be harvested from plants 
+ to later be used in agriculture. Knowing the properties of these plants can assist a player in their
+ survival as well as advancing various areas of research. Some skillsets provide bonuses to finding and
+ identifying the properties of plants that are found. Even collecting grass, leaves, bark, sticks...
+ in short, things of low value can be done in game. 
+ 
+ Fungus - is in a different category as fungai have different properties than plants. They too provide
+ value in crafting, eating, medicinal, stimulant, poison, and drug areas. There is a twist in the 
+ fungai realm, however. As the invading nematodes overtook the planet, spores from their world also were
+ dispersed unintentionally onto our planet. As the story progresses, these fungai start popping up 
+ throughout the world. They will carry unique properties, especially as the begin to create symbiotic
+ relationships with the plants and other fungai around them. Those with specific proficiencies will be 
+ able to exploit their properties to the fullest. If ingested, however, a player could die or have 
+ extremely adverse effects that could inhibit them or even cripple them. 
+ 
+ Computers - computers are an important element for research and productivity. With the invasion, systems,
+ private information, secure information, and research becomes accessable to those with the right skills to 
+ extract it. Additionally, computers are utilized to automate specific processes through the creation of 
+ controlers. 
+ 
+ Robots - robotics is an important field to assist with what would normally be tasks that would be too 
+ fatiguing for humans to do. They can also work as soldiers and assist in manufacturing. 
+
+ 

@@ -1,0 +1,84 @@
+Actions LIST
+
+Canon: Silent / Tactical / Forage (and other states below) are the **approach** set before the hatch (canon_hub.txt). They are not a chat-command product. Flavor emotes are not Phase 1 systems.
+
+
+Note: Actions are specific actions avaliable for world interaction.
+You can use any of the actions. Some have no consequences, but some
+might lead to unexpected consequences. 
+
+/cry
+/laugh
+/yell
+/inspect
+/smell
+/listen
+/taste
+/eat
+/push
+/pull
+/press
+/punch
+/kick
+/slap
+/sucker punch
+/take
+/open
+/close
+/knock
+/kneel
+/prone
+/retrieve
+/sit
+/rest
+/sleep
+/hide
+/joke
+/kiss
+/tickle
+/pet
+/dance
+/pick
+/gather
+/unlock
+/lock
+/pee
+
+
+Weapons:
+/swing
+/fire
+/throw
+/stab
+/jab
+/block
+/scope
+/set
+/reload
+/aim
+/hip fire
+
+
+Note: States are a way to automatically select for specific actions
+This gives the player a way to set their character up for a specific 
+instance or "mission" that best utilizes the various actions available. 
+Think of them as a preset that the player can utilize as well as customize.
+
+States:
+/silent
+/tactical
+/forage
+/discover
+/combat
+/offensive combat (strike first)
+/defensive combat (block first)
+/energy conservation
+
+World Environment
+Notes: walking and running have their own costs in sound produced, energy consumed
+and fatigue levels. By utilizing specific states, one can reduce the negative costs
+of specific actions. Additionally, depending on skills developed, can highten specific
+actions, giving them success bonuses. An example might be tactical will automatically
+reduce noise, limit use of light, and auto reload. Forage might increase discovery and
+spotting of useful items. Additionally, it would auto inspect useful items and bring to
+the attention of the player.

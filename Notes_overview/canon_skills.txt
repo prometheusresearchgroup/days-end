@@ -1,0 +1,26 @@
+DAYS END — SKILLS / LEANS LOCK
+Locked 2026-08-23 after path 5 (skills only). Does not authorize code. Does not cut the item catalog (not discussed yet).
+
+PHASE 1 LEANS (the only start “classes”)
+Survivalist, Mechanic, Tinkerer.
+A lean is a bias, not a door. Anyone may attempt another line’s task. The lean gives:
+- better odds / less time on that line
+- unique branches others do not see (forage tells, pump/repair trees that finish, traps/hatch the board respects)
+Odds sit under unique verbs. +% alone is not identity.
+
+NO CURSES
+No generalist debuff. No lockout. Master-everything is expensive because nights, sorties, and unique branches are finite. Smart play is privileged by the loop, not by a penalty stat.
+
+GROWTH
+Other specialties open when story/phase requires them — not because a spreadsheet is lonely.
+Phase 2 unlocks a new set. That set is still incomplete. Later phases finish the binder. Uncovered lines in Classes.txt (Physicist, AI, Geneticist, Bio-Engineer) stay uncovered until the story says so.
+
+HOLE THEN CELL
+Phase 1: the bunker specializes. Principal = the lean. NPCs are real other lines when present — but Phase 1 roster is **thin** (few NPCs; canon_items.txt).
+Phase 2: the alliance is the same idea at cell scale. Complementary, not exclusive.
+
+OBSERVE
+A lean may notice more. It does not tutorialize (canon_hosts.txt).
+
+UNTOUCHED
+Items: canon_items.txt. Hub, city, hosts, time, economy locks unchanged. Alliances remain Phase 2.

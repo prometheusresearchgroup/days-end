@@ -1,0 +1,40 @@
+DAYS END — HUB / DEATH / VIEW LOCK
+Locked 2026-08-23 after challenge 1. Does not add XCOM systems. Does not authorize code.
+
+GENRE (DISCUSSION TEMPLATE, NOT A CLONE)
+XCOM-like only as a way to talk: a base is the stage; you send work out from it; fights are turn-based on a tactical board. We are not rebuilding XCOM.
+
+HUB
+The bunker is the inheritance, the profile, and the main stage. It is a schematic / graphical menu (stores, radio, hatch, tasks). No walkable 3D bunker. No roaming avatars.
+
+Hatch opens the **city board** (canon_city_map.txt): shared district map, not a walk. From a block: tree or tactical instance.
+
+FOUR SURFACES (no fifth camera)
+1. Bunker schematic
+2. City board (districts / fog / phase locks)
+3. Decision tree (tasks)
+4. Tactical board (turn-based; camera looks at the board, not over a shoulder)
+
+1st-person is parked. game_pyrymid.txt is superseded.
+
+APPROACH
+States in actions_states.txt (Silent / Forage / Tactical, etc.) are the approach set before the hatch — not a chat-command MMO.
+
+TWO VERBS, TWO UIs (unchanged)
+- Tasks (forage, pick, leave traps, talk, prep): decision trees. No instance map.
+- Missions / encounters (someone can die in the next turns): turn-based tactical instances.
+
+DEATH
+The body is a loadout. It can die. Carried gear is lootable. A new face continues the same bunker. Death is not a new game.
+
+PROFILE
+Scores (trust / activity / contribution / bad-actor marks) live on the bunker = the player. People forget the face; they remember the address. NPC relationships still dissolve on death (overview). They may return because of the hole’s name, not because the dead person respawned.
+
+ONE HOLE, NO ALTS
+One account, one bunker, one living principal at a time. No second bunker as a laundry. No alts. If you play, you play as you.
+
+WIPE
+Abandoning the base is the only reputation wipe. That is starting from scratch. Death is not.
+
+UNTOUCHED
+NFT burn-on-corpse stays as written until a human-approved packet. Economy now: canon_economy_now.txt.

@@ -1,0 +1,17 @@
+GAME PYRAMID — SUPERSEDED 2026-08-23
+Do not build from this file. Living view locks: canon_hub.txt, canon_city_map.txt, canon_hosts.txt.
+Working tree: canon_source.txt. Pre-canon code: archive/pre_canon_2026-09-05/.
+
+Original sketch (kept for history only):
+- STORY: alien takeover / human survival
+- VIEWS once listed: 2D puzzles, 3rd-person instances, 1st-person hive invasions, 2D zone on 3D map
+
+Those four views are not the product. 1st-person is parked. No walkable 3D.
+
+CURRENT SURFACES (only these):
+1. Bunker schematic (hub / profile)
+2. City board (shared map of the start city: districts, fog, locks — not walking)
+3. Decision tree (tasks)
+4. Tactical board (turn-based instances)
+
+See canon_hub.txt and canon_city_map.txt.

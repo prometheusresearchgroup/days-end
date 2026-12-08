@@ -1,0 +1,51 @@
+DAYS END — CITY BOARD LOCK
+Locked 2026-08-23 after path 4. Does not authorize code. Does not add walking.
+
+THIS IS NEW SPATIAL STRUCTURE (not in the original overview).
+The city is a shared board you read and tap, in the spirit of The Division 2’s *map screen* (districts, points of interest, missions, locked regions). It is not The Division’s walk. It is not an XCOM geoscape clone.
+
+SURFACES (replaces “three surfaces” talk)
+1. Bunker schematic — home, profile, rooms as buttons.
+2. City board — hatch view: one shared map for every bunker tied to that start location.
+3. Decision tree — tasks on a block (forage, pick, leave traps, talk).
+4. Tactical board — contact / PvP / mission. Same board for hosts and players.
+
+Start: player picks a location (list in starting_zones.txt). Bunker sits *near* that city, not in the rich center. Travel to an open block spends the sortie budget (canon_time_meters.txt).
+
+SHARED + STARTING APART
+The city is shared. All bunkers on that location see the same board.
+Each new player opens on the **outer perimeter**, a very small slice of a large map, so early game does not stack bodies on one block.
+Overlap is not a bug later: the **center is where paths meet** — harder hosts, better finds, other players. Perimeter is solitude; center is contested.
+
+MAPS ARE FIXED AND LARGE
+Each shipped city is one highly detailed, massive, **fixed** board. Continuity: every player on that location sees the same streets, locks, and landmarks. The map does not procgen per player. Block *play* is still templates (below). The *layout* is authored once.
+
+PHASE 1 vs PHASE 2 CONTACT
+Phase 1: little to no player contact. Shared map, but the open rim is big and the inward gates are tight — solitude is the experience.
+Phase 2: the map *pushes* collision (opened mid/inner rings, contested finds). Center traffic is the social game. Do not fake this with private city instances.
+
+SHIP SET
+Design **2–4** cities as the core hubs. Start with those. Later: add cities if population/activity warrants it, or keep the core. Do not build the full starting_zones list in Phase 1.
+
+WHY YOU LEAVE (two instance flavors — not two more UIs)
+1. Story / world-acting-on-you: the board or tree is forced or offered by the world.
+2. Need / skill / NPC / bunker: you choose to go because the hole, the roster, or a skill line needs it.
+Both still resolve as a **tree** or a **tactical board**. No fifth surface.
+
+UNLOCKS (two different locks — do not mix)
+- Fog / labyrinth: finishing a block (tree or instance) can open an adjacent block. Outward-in, toward the center.
+- Phase / story: deeper rings stay gated until the server unlocks the next phase (Phase 1 is the game). Gated penetration is intended.
+
+BLOCKS ARE TEMPLATES
+A city this large cannot be a unique novella per block. District type + ring (outer / mid / center) + day/night + approach (Silent / Forage / Tactical from actions_states) modify a template. Do not invent a new system per street.
+
+PHASE 1 SHIP SET
+The country/city list is a menu, not a promise to build eighteen labyrinths. Core is 2–4 authored cities. Adding a city is a later packet.
+
+PARKED
+VR / “neutral zone” headset market is a tease or a later door — not a Phase 1 surface.
+1st-person hives parked.
+Walkable streets parked.
+
+UNTOUCHED
+Hosts: canon_hosts.txt. Hub/death: canon_hub.txt. Clocks: canon_time_meters.txt.

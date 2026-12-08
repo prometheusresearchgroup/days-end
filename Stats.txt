@@ -1,0 +1,61 @@
+Stats and Impacts
+
+
+Stats:
+ Strength
+ Endurance
+ Matabolism
+ Sleep Dependance
+ Muscle tone/Composition (nutrition based)
+ Dexterity
+ Reflexes
+ Memory Recall (auto logs things you hear - makes learning and crafting faster)
+ 
+ Survival Stats:
+ Fatigue
+ Hunger
+ Hydration
+ Sleep
+ Sanitation
+ 
+ 
+ Things that can kill you:
+ Sleep deprevation
+ Starvation
+ Aliens
+ Other Players
+ Injuries that can become infected
+ Broken bones
+ Illness
+ Dehydration
+ Food Poisoning
+ Poison
+ Toxic Environments
+ Burned to death
+ Electrocution
+ Traps
+ Getting Run Over by a car
+ Crushed
+ Drown
+ Strangled
+ Shot
+ Stabbed
+ Decapitation
+ Hypothermia
+ 
+ Things that will slow you down, and possibly kill you:
+ Heat Stroke
+ Sleep Deprived
+ Dehydrated
+ Over Exertion
+ Soaked
+ Wet feet
+ Injured
+ Sick
+ Lack of food
+ Poor quality of food
+ Poor quality of water
+ Dyptheria
+ A broken bone
+ Poor hygene
+ Weight of Gear/Supplies

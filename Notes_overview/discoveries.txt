@@ -1,0 +1,112 @@
+DISCOVERIES
+
+Note: discoveries happen by accident, and there are precursors to that discovery. The game is not designed
+to guide players to those discoveries; rather, the goal is to happen upon them by accident.
+
+Discovery Triggers:
+	capturing an alien
+	having specific items to use in experimentation
+	having a location to house the alien in a stasis
+	having a location to manufacture
+	having a location to sample
+	having a location to access AI
+	having a location to run tests
+	having a location to experiment 
+	having access to specific materials
+	having access to specific tech
+	having access to specific chemicals
+	having access to specific "test" subjects
+	having access to specific viruses
+	having acces to specific energy resources
+	having knowledge of specific types of programming
+	having access to certain research data bases
+	having access to specific patent databases
+	having access to specific communication capabilities
+	having access to specific parts
+	having access to manufacture custom parts
+	have witnessed or discovered specific world events
+	having ability to seperate compounds
+	Have collected enough "experts" in the team
+	Have hit specific discovery milestones
+	
+Accidental Discovery Process:
+	Witness an event
+	Provide specific components to try and mix (this takes time and may have some prereuisites)
+	Have the ability to test "discovery" (many will require fine tuning in order to be effective. Without test subjects, the creation will likely not work, or work well.)
+	Correctly identify what components might be needed to create a specific tech. 
+	Have access to advanced manufacturing plant or equipment
+	
+
+CATEGORIES
+	Aliens
+	Tech
+	Materials
+	AI
+	Propulsion
+	Tools
+	Robotics
+	Genetics
+	Energy
+	Agriculture
+	Physics
+	Metallurgy
+	Weapons
+	Chemical
+
+Aliens
+	it started with the nematode
+	translucent skin
+	is vulnerable to light, making them lathargic
+	came on comet
+	nematode takes over nervous system of host
+	begins over-writing genetic code of host
+	sensative to specific harmonic frequencies
+	some frequencies confuse 
+	some frequencies incompacitate
+	some frequencies cause frenzy
+	sensative to higher light frequencies in the ultra violet 
+	skin retains light and glows for a short time
+	skin light retention happens at the infra red frequencies
+	aliens see in the infra red spectrum
+	aliens have hieghtened smell
+	aliens navigate with innaudible clicks to humans
+	dogs can hear clicks
+	aliens have a very keen sense of hearing
+	aliens navigate using their sonar
+	alien sight is limited, and can be blinded with light bursts
+	aliens utilize their sonar and sense of smell primarily
+	Nematode is phase one of hostile takeover
+	rebirth is the second phase where the first progeny completely shed host model
+	rebirth allows for the first implimentation of genetic re-writing. 
+	rebirth initiates the second phase of re-writting of genetic code
+	rebirth aliens move signigifcantly faster, are more deadly
+	rebirth aliens are able to grow spikes, stabbing weapons, and projectiles
+	rebirth aliens also have spitters
+	rebirth aliens still have a humanoid form
+	Hyjacking takes multiple and an undetermined number of itterations before aliens gain true form
+	third generation aliens look less human and more alien than ever. They can now chameleon.
+	third generation aliens can now climb walls and move on cielings
+	third generation aliens move faster and are even stronger
+	Underground metamorphasis hives begin to be discovered
+	Alien fungai traveled with the aliens and starts to sprout and mingle with terrestrian fungai
+	
+Tech
+	Ultra high frequency projection
+	Ultra violet light beams
+	automation controlors
+	infra red light pulses
+	phase light reflectors 
+	uni polar magnets
+	anti gravity harmonics
+	ressonant amplification
+	mini partical accelerators
+	phase shift induction
+	Fusion induction particals
+	fusion mapping
+	fusion manipulation
+	crystaline gating
+	
+
+
+	
+	
